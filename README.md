@@ -6,6 +6,7 @@ Windows 独立试玩版（内容同步自 2026-12-13 工作区，Godot 4.7.2 导
 
 ## 下载
 
+- [Release 附件 zip](https://github.com/wdzqn/tianheng-mijing/releases/latest)（约 201 MB，浏览器可直接下载；解压后双击 `天衡秘境.exe`）
 - [天衡秘境.exe](天衡秘境.exe)（Git LFS，约 273 MB）
 - [游戏内容总览](游戏内容总览.md)
 - [试玩说明](试玩说明.txt)
